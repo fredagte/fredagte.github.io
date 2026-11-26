@@ -13,6 +13,17 @@
       "sha256": "1dbdcb13ddb237fcbe2b3f2ca087a775f55249762c47c5684c6212d46a53e84e"
     },
     {
+      "id": "de-ar",
+      "source": "de",
+      "target": "ar",
+      "version": 2,
+      "entries": 30477,
+      "file": "de-ar.db.gz",
+      "size": 6797500,
+      "installedSize": 16470016,
+      "sha256": "51db3cff145591a5d929a71a2aec8c0ba5d3bda83e2b31007579de2310000b80"
+    },
+    {
       "id": "de-en",
       "source": "de",
       "target": "en",
@@ -33,6 +44,17 @@
       "size": 17213494,
       "installedSize": 39362560,
       "sha256": "a7eb1d13fe85accda0d6bf63a490a530c32267d0cb5bd4939045c40e86578b52"
+    },
+    {
+      "id": "de-fa",
+      "source": "de",
+      "target": "fa",
+      "version": 2,
+      "entries": 18062,
+      "file": "de-fa.db.gz",
+      "size": 4182163,
+      "installedSize": 10072064,
+      "sha256": "f1b7d01fe0c62e2776d490f7e86e18ce10ddb77e9e9d5cccded8f131d8689eaf"
     },
     {
       "id": "de-it",
@@ -134,6 +156,17 @@
       "sha256": "ddc6e6da6f75229c8a1a868237f70a4093869e04acc9fd33ab91bd071f3822ba"
     },
     {
+      "id": "es-ar",
+      "source": "es",
+      "target": "ar",
+      "version": 2,
+      "entries": 29301,
+      "file": "es-ar.db.gz",
+      "size": 6461124,
+      "installedSize": 16490496,
+      "sha256": "09bbf1c086111edb88b25eb29e8712437952f77cc6d6d783c44e72c7b0d69261"
+    },
+    {
       "id": "es-de",
       "source": "es",
       "target": "de",
@@ -189,15 +222,37 @@
       "sha256": "31bc6dbf7426040168037f590b7a3fd2327626f905d0ed62a26c0a3186759b60"
     },
     {
+      "id": "fa-de",
+      "source": "fa",
+      "target": "de",
+      "version": 3,
+      "entries": 13802,
+      "file": "fa-de.db.gz",
+      "size": 76466174,
+      "installedSize": 106115072,
+      "sha256": "0e938abe3ecdfcf971f6c5bdd49d779bd726f4ce03f2fce9d87235f0593e100c"
+    },
+    {
       "id": "fa-en",
       "source": "fa",
       "target": "en",
-      "version": 2,
+      "version": 3,
       "entries": 15052,
       "file": "fa-en.db.gz",
-      "size": 3891615,
-      "installedSize": 10100736,
-      "sha256": "0a929783665719acc4a7cf622e74fa8b2243864a6efa386b8b0438ee433f31c6"
+      "size": 66313645,
+      "installedSize": 99229696,
+      "sha256": "7d8b1d8e6e50bfa297601c1ec338af33afaac12bb7a76db88ee89b25a4370ea2"
+    },
+    {
+      "id": "fr-ar",
+      "source": "fr",
+      "target": "ar",
+      "version": 2,
+      "entries": 24528,
+      "file": "fr-ar.db.gz",
+      "size": 4822942,
+      "installedSize": 11329536,
+      "sha256": "f5b0b0c9b955536deb743e5a324604c85e2b09fc8359a9f6feddf864e3b5ad55"
     },
     {
       "id": "fr-de",
@@ -255,6 +310,17 @@
       "sha256": "d2b94982d01aa53590f55d4ab2a1682d3c3e2d8c4eb019050503a6b4da478c3f"
     },
     {
+      "id": "it-ar",
+      "source": "it",
+      "target": "ar",
+      "version": 2,
+      "entries": 21496,
+      "file": "it-ar.db.gz",
+      "size": 4330902,
+      "installedSize": 10567680,
+      "sha256": "be8d534cd39451e4264f4c35583e463327a1aedd7406a2057495d68992fffbfd"
+    },
+    {
       "id": "it-de",
       "source": "it",
       "target": "de",
@@ -308,6 +374,17 @@
       "size": 5581373,
       "installedSize": 12505088,
       "sha256": "64a30e5208338ee5700a0580a11ffc74eb86cb651b206ce026936a6b790bc46f"
+    },
+    {
+      "id": "tr-ar",
+      "source": "tr",
+      "target": "ar",
+      "version": 2,
+      "entries": 18264,
+      "file": "tr-ar.db.gz",
+      "size": 9796447,
+      "installedSize": 32677888,
+      "sha256": "6308c0251816f15d37b46765c318ff6d9a539f2b1e9aa7647fb4dfe5de383dc9"
     },
     {
       "id": "tr-de",
